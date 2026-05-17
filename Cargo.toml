@@ -1,0 +1,20 @@
+[package]
+name = "yoga"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust reimplementation of Facebook's Yoga flexbox layout engine"
+license = "MIT"
+
+[lib]
+name = "yoga"
+path = "src/lib.rs"
+
+[features]
+default = []
+
+[lints.clippy]
+too_many_arguments = "allow"
+module_inception = "allow"
+nonminimal_bool = "allow"
+
+[dev-dependencies]
