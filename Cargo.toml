@@ -1,5 +1,5 @@
 [package]
-name = "yoga"
+name = "yoga-rs"
 version = "0.1.0"
 edition = "2021"
 description = "Pure-Rust reimplementation of Facebook's Yoga flexbox layout engine"
